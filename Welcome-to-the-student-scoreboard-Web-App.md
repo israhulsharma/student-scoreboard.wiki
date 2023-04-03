@@ -1,5 +1,5 @@
 ## Table of contents
-* Design
+* [Design](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#design)
   * Screenshots 
 * Links
 * My Process 
