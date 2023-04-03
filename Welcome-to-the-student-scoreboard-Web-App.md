@@ -1,4 +1,4 @@
-## ## Table of contents
+## Table of contents
 * [Design](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#design)
   * Screenshots 
 * [Links](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#links)
@@ -6,8 +6,8 @@
   * [Languages and Tools](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#languages-and-tools)
   * [Built with](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#built-with)
   * [Use Cases](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#use-cases)
-  * Useful Resources
-* Author
+  * [Useful Resources](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#useful-resources)
+* [Author](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#author)
 ## Design
 ### Screenshots
 Mobile
