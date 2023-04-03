@@ -1,8 +1,8 @@
-## Table of contents
+## ## Table of contents
 * [Design](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#design)
   * Screenshots 
-* Links
-* My Process 
+* [Links](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit#links)
+* [My Process](https://github.com/israhulsharma/student-scoreboard/wiki/Welcome-to-the-student-scoreboard-Web-App/_edit##my-process) 
   * Languages and Tools 
   * Built with 
   * What I learnt 
